@@ -1,6 +1,6 @@
     .data
 buf: .asciz "aplaEadaxcaM akRAp" 
-     .align 2 # alinha a 2^2   
+     .align 2 # alinha a 2^2 para n
 n: .word 18
 count: .word 0
 
